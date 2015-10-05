@@ -39,11 +39,11 @@ If you want extra brownie points, it helps to do some pre-work on your track bef
 
 This helps reduce any background noise or hissing. The steps are:
 
-1) Select a few seconds of the track where you aren't talking.
-2) Select Noise Reduction... from the Effects menu
-3) Click "Get Noise Profile"
-4) Select Noise Reduction... from the Effects menu again
-5) Click OK
+1. Select a few seconds of the track where you aren't talking.
+1. Select Noise Reduction... from the Effects menu
+1. Click "Get Noise Profile"
+1. Select Noise Reduction... from the Effects menu again
+1. Click OK
 
 #### Mute when you aren't talking
 
