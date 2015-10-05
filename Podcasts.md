@@ -49,10 +49,10 @@ This helps reduce any background noise or hissing. The steps are:
 
 A lot of microphones will pick up ambient noise from your room and some even pick up the other people speaking. To minimize this, you can silence all audio between the parts where you're speaking. To do this:
 
-1) (Optional) Zoom in to the track. This helps pinpoint when to start and stop
-2) Select a section when you aren't speaking
-3) Select Silence Audio from the Edit | Remove Special menu. (Shortcut: Cmd-L on Mac, Ctrl-L on Windows)
-4) Repeat for all sections where you aren't speaking
+1. (Optional) Zoom in to the track. This helps pinpoint when to start and stop
+2. Select a section when you aren't speaking
+3. Select Silence Audio from the Edit | Remove Special menu. (Shortcut: Cmd-L on Mac, Ctrl-L on Windows)
+4. Repeat for all sections where you aren't speaking
 
 
 <sup>*</sup> Links for the Trello board and for uploading your track can be found by asking on Slack.
