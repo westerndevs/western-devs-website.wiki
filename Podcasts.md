@@ -1,37 +1,47 @@
 Podcasts are usually recorded on Fridays at noon central time. The topic is announced early in the week based on ideas from our Trello board<sup>*</sup>.
 
-Each participant in the podcast is responsible for recording their own audio. Afterward, the individual tracks are merged together and edited. This produces much higher quality audio and limits issues related to network latency. In addition, someone will typically record the entire Skype call locally to be used as a backup in case there are issues with someone's personal audio track.
+Podcasts are recorded using [Zencastr](http://www.zencastr.com). To start a new podcast, first set up an account with Zencastr which will link to your DropBox account. The process is:
+
+1) Create a new podcast in Zencastr
+2) Send a link to the participants
+3) Participants click the link to join the podcast
+4) The host clicks the Record button in the top left
+5) When the podcast is over, the host clicks Stop in the top left
+
+At this point, each participant's individual tracks will automatically be uploaded to the host's DropBox account. Each participant will also receive a copy of their track for backup purposes.
+
+In addition, someone will typically record the entire Skype call locally (using Call Recorder) to be used as a backup in case there are issues with someone's personal audio track.
 
 To participate in a podcast, you need the following:
 
 * Skype
-* Audacity
 * Headphones
 * A quiet room
 
-Once the call starts, someone will cue when to start recording. This is for convenience to make editing easier. If you join late, just start recording on Audacity as soon as you can.
-
 During the call, pay attention to the Skype chat. We use this to keep things moving and avoid spending too much time on any one topic.
-
-After the call, save your recording in MP3 format and upload it to DropBox or OneDrive<sup>*</sup>.
 
 ## Tips
 
-#### Record in mono
-By default, Audacity records in stereo. Tracks are easier to deal with in mono so if you remember, record your track in mono.
+#### Make sure you're recording
+
+After clicking the Zencastr link, test that it's using the correct mike by saying something and making sure the audio is being picked up by Zencastr. If you have more than one mike, Zencastr might use the wrong one.
+
+#### Leave Zencastr open
+
+If you leave early, DO NOT close the Zencastr tab in your browser or you risk losing your audio. Instead, leave the tab open until the podcast is finished and the host clicks stop.
 
 #### Check your volume
 Make sure you aren't recording too high (which results in clipping) or too low.
 
 #### Mute yourself...
-When you aren't talking, mute your microphone to minimize background noise and interruptions (e.g. someone calls you in the middle of the podcast).
+When you aren't talking, mute your microphone or Skype to minimize background noise and interruptions (e.g. someone calls you in the middle of the podcast).
 
 #### ...but don't forget you're still recording
 Unless you are muting directly on your microphone, you're still being recorded and whatever you say will still show up during editing. Of course, this will be removed for the final podcast but keep in mind, the person editing will still hear it. 
 
 ## Extra credit
 
-If you want extra brownie points, it helps to do some pre-work on your track before uploading it. This is optional but keep in mind that if you don't do it, the person editing the podcast will follow these exact same steps on your track. Once you get proficient, these steps should take about 10-15 minutes to complete.
+If you want extra brownie points, it helps to do some pre-work on your track. This is optional but keep in mind that if you don't do it, the person editing the podcast will follow these exact same steps on your track. Once you get proficient, these steps should take about 10-15 minutes to complete.
 
 *NOTE:* As a general practice, make a copy of your track before editing. If things go wrong, just upload your original track.
 
