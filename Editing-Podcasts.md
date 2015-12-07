@@ -79,8 +79,8 @@ With the beginning of the podcast finished, follow similar steps to do the outro
 This is straightforward. Just be sure to set the following fields:
 
 * Artist: Western Devs
-* Title: <title of the podcast>
-* Year: <year it was recorded>
+* Title: --title of the podcast--
+* Year: --year it was recorded--
 
 #### Upload to Azure and LibSyn
 
@@ -98,10 +98,10 @@ This is a normal post with a few extra fields:
 
 * categories: podcast
 * excerpt: "A one-liner summarizing the podcast, preferably witty but you don't have to break with tradition"
-* libsyn: <the ID of the episode from LibSyn>
+* libsyn: `ID of the episode from LibSyn`
 * podcast: "FilenameOfThePodcast.mp3"
 * podcast-running-time: "HH:MM"
-* podcast-filesize: <filesize in bytes>
+* podcast-filesize: `filesize in bytes`
 * participants: author IDs of the participants. If there is a guest speaker, you can include their name as if it were an author ID (e.g. scott_guthrie). It will get converted to proper casing (without a link) when it is published
 
 For the body of the podcast, you can copy an existing one for reference.
