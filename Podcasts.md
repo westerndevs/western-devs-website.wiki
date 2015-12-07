@@ -2,11 +2,11 @@ Podcasts are usually recorded on Fridays at noon central time. The topic is anno
 
 Podcasts are recorded using [Zencastr](http://www.zencastr.com). To start a new podcast, first set up an account with Zencastr which will link to your DropBox account. The process is:
 
-1) Create a new podcast in Zencastr
-2) Send a link to the participants
-3) Participants click the link to join the podcast
-4) The host clicks the Record button in the top left
-5) When the podcast is over, the host clicks Stop in the top left
+1. Create a new podcast in Zencastr
+2. Send a link to the participants
+3. Participants click the link to join the podcast
+4. The host clicks the Record button in the top left
+5. When the podcast is over, the host clicks Stop in the top left
 
 At this point, each participant's individual tracks will automatically be uploaded to the host's DropBox account. Each participant will also receive a copy of their track for backup purposes.
 
