@@ -8,11 +8,12 @@ The basic steps for editing a podcast are:
 4. Remove extended silences and, where practical, any "umms" and "errrs"
 5. Clean up sections where multiple people are talking
 6. Merge all tracks together (Mix and Render from the Tracks menu)
-7. Import the music and the introductory narration
-8. Export as MP3
-9. Upload the podcast to Azure and create an episode in LibSyn
-10. Create and publish a Markdown post
-11. Profit
+7. Run the Compressor effect on the merged track
+8. Import the music and the introductory narration
+9. Export as MP3
+10. Upload the podcast to Azure and create an episode in LibSyn
+11. Create and publish a Markdown post
+12. Profit
 
 #### Remove background noise
 
