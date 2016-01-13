@@ -40,7 +40,9 @@ To start a new podcast, first set up an account with Zencastr which will link to
 
 At this point, each participant's individual tracks will automatically be uploaded to the host's DropBox account. Each participant will also receive a copy of their track for backup purposes.
 
-In addition, someone will typically record the entire Skype call locally (using Call Recorder) to be used as a backup in case there are issues with someone's personal audio track.
+In addition, you should record the entire Skype call locally (using Call Recorder) to use as a backup in case there are issues with someone's personal audio track.
+
+NOTE: As of January 2016, Zencastr has a new feature that uses VOIP to record directly in the app, obviating the need for Skype. Early tests of the feature were not successful. Give it a try but be prepared to revert to the original method of calling via Skype. And even if it works, using Call Recorder with Skype is still a prudent backup plan.
 
 ## Extra credit
 
