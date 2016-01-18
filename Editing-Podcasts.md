@@ -95,17 +95,55 @@ Make a note of the ID that LibSyn created for the episode.
 
 #### Create a post for the podcast
 
-This is a normal post with a few extra fields:
+This is a normal post with a few extra fields. Run the following to create a new draft podcast:
 
-* categories: podcast
-* excerpt: "A one-liner summarizing the podcast, preferably witty but you don't have to break with tradition"
-* libsyn: `ID of the episode from LibSyn`
-* podcast: "FilenameOfThePodcast.mp3"
-* podcast-running-time: "HH:MM"
-* podcast-filesize: `filesize in bytes`
-* participants: author IDs of the participants. If there is a guest speaker, you can include their name as if it were an author ID (e.g. scott_guthrie). It will get converted to proper casing (without a link) when it is published
+`hexo new podcast "Title"`
 
-For the body of the podcast, you can copy an existing one for reference.
+Don't include the word `Podcast: ` in the title. This will get added automatically when the site is generated in Hexo.
+
+Here is some sample front matter:
+
+```
+---
+layout: podcast
+title:  "Barriers for Women in Technology"
+date: 2015-12-14T13:12:40-05:00
+categories: podcasts
+excerpt: "Special guest Rachel Thomas and the Western Devs discuss the barriers facing women when they enter and when they stay in technology"
+comments: true
+podcast: 
+    filename: "BarriersForWomenInTechnology.mp3"
+    length: "46:38"
+    filesize: 44773146
+    libsynId: 1234567
+participants: 
+    - kyle_baley
+    - dylan_smith
+    - lori_lalonde
+    - dave_white
+    - james_chambers
+    - wendy_closson
+    - donald_belcham
+    - jason_row
+    - peter_ritchie
+    - rachel_thomas
+links:
+    - Rachel Thomas (Twitter)|https://twitter.com/math_rachel
+    - Rachel Thomas (Medium)|https://medium.com/@racheltho
+    - It's not just a pipeline problem|https://medium.com/@racheltho/if-you-think-women-in-tech-is-just-a-pipeline-problem-you-haven-t-been-paying-attention-cb7a2073b996
+music:
+    - title: Doctor Man
+      artist: Johnnie Christie and the Boats
+      url: https://www.youtube.com/user/jwcchristie
+````
+
+Some notes:
+
+* Make sure you include an excerpt to show in post listings. It should be a quick one-liner summarizing the podcast, preferably witty but you don't have to break with tradition.
+* If there is a guest speaker, you can include their name as if it were an author ID (e.g. scott_guthrie). It will get converted to proper casing (without a link) when it is published
+* Each link should be a pipe-limited list. The first item is the text and the second, the actual link
+
+For the body of the podcast, you can copy an existing one for reference. It usually consists of a simple bulleted list of main talking points.
 
 After publishing the podcast, copy and paste the body of the post to the Description of the episode in LibSyn
 
