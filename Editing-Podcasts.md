@@ -15,7 +15,7 @@ The basic steps for editing a podcast are:
 11. Create and publish a Markdown post
 12. Profit
 
-#### Remove background noise
+### Remove background noise
 
 This helps to remove ambient noise from a track. In Audacity:
 
@@ -30,13 +30,13 @@ The process takes about 30 seconds
 
 _NOTE:_ When selecting a small section of the track, do not select a spot where the participant has muted themselves. The goal is to select a section where the candidate is actively recording but is not speaking. If they are muted, the microphone isn't picking anything up so the noise profile will not be useful.
 
-#### Mute non-talking sections
+### Mute non-talking sections
 
 The recordings will often pick up background sounds, like typing, or cell phone notifications, or people talking in the background. These don't get removed with Noise Reduction.
 
 To mute a section, select an area right after a talking point and right before the next talking point. Then press Cmd-L (or Ctrl-L) to mute it. Other useful shortcut keys: Shift+PgUp and Shift+PgDn to quickly navigate within a track. Shift+. will also move forward slightly
 
-#### Remove extended silences and hesitations
+### Remove extended silences and hesitations
 
 When removing silences and hesitations, you must remove them from _every_ track so ensure everything stays lined up. Audacity can be a little flaky here so here's one reliable way to do it:
 
@@ -48,11 +48,11 @@ When removing silences and hesitations, you must remove them from _every_ track 
 
 Other useful shortcuts: Cmd-1 (or Ctrl-1) to zoom in for finer grained control; Cmd-3 (or Ctrl-3) to zoom out
 
-#### Clean up sections with too much talking
+### Clean up sections with too much talking
 
 In some places, more than one person is talking at the same time. Usually one person "wins" these overlapping discussions and the others eventually shut up. To make this sound better, it's a good idea to mute the "losers".
 
-#### Import music and intro
+### Import music and intro
 
 The shared DropBox account contains two Audacity projects for the music, both in the Podcasts | Miscellaneous folder:
 
@@ -75,7 +75,7 @@ At this point, it's easier if you import the introductory narration track _befor
 
 With the beginning of the podcast finished, follow similar steps to do the outro. The fade-in should happen very shortly after everyone says goodbye. (Tip: Don't be afraid to move everyone's goodbyes closer together.) Once you've found this point, find a good spot to start fading in the music and _mute_ (don't delete) before that in the closing music track. Then fade in starting from that point.
 
-#### Export as MP3
+### Export as MP3
 
 This is straightforward. Just be sure to set the following fields:
 
@@ -83,7 +83,7 @@ This is straightforward. Just be sure to set the following fields:
 * Title: --title of the podcast--
 * Year: --year it was recorded--
 
-#### Upload to Azure and LibSyn
+### Upload to Azure and LibSyn
 
 For now, Azure is a backup and probably isn't necessary. All the same, use whatever tool you like to upload the finished podcast to the _podcasts_ bucket of the Western Devs Azure account. Ask on Slack for the storage account and storage access key values required for the upload.
 
@@ -93,7 +93,7 @@ In LibSyn, create a new episode on the Western Devs Podcast show. On this screen
 
 Make a note of the ID that LibSyn created for the episode.
 
-#### Create a post for the podcast
+### Create a post for the podcast
 
 This is a normal post with a few extra fields. Run the following to create a new draft podcast:
 
@@ -147,6 +147,6 @@ For the body of the podcast, you can copy an existing one for reference. It usua
 
 After publishing the podcast, copy and paste the body of the post to the Description of the episode in LibSyn
 
-#### Profit
+### Profit
 
 `// TODO`
